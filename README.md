@@ -31,9 +31,9 @@ On first launch, choose **Get started** to create a profile, or **Explore with d
 
 ## Install on an Android phone
 
-The app is deployed to GitHub Pages by the workflow in `.github/workflows/deploy.yml` on every push to `main`. One-time setup: in the GitHub repository open **Settings → Pages** and set **Source** to **GitHub Actions**.
+The app is hosted on Vercel, which redeploys on every push to `main`. `vercel.json` sends page addresses such as `/dashboard` to the app so links and the installed app open correctly.
 
-Then open `https://<user>.github.io/<repo>/` in Chrome on the phone and tap **Install** (or Chrome menu → **Install app**). Installing and step counting need https, so use the Pages link rather than a local network address.
+Open https://fitnessapp-eight-phi.vercel.app/ in Chrome on the phone and tap **Install** (or Chrome menu → **Install app**). Installing and step counting need https, so use the Vercel link rather than a local network address.
 
 To count steps, open **Log steps** on the dashboard or **Settings → Phone app & steps** and tap **Start**. Android pauses the motion sensor when the screen is off or another app is in front, so steps are counted only while FitTrack is open; turn on **Keep screen on while counting** for walks. Steps taken with the app closed can still be added by hand.
 

@@ -4,7 +4,7 @@ import tailwindcss from '@tailwindcss/vite';
 import { fileURLToPath, URL } from 'node:url';
 
 export default defineConfig({
-  // GitHub Pages serves the app from /<repo>/; set BASE_PATH there. Local builds use /.
+  // Set BASE_PATH when hosting under a sub-path (e.g. /repo/). Vercel and local builds use /.
   base: process.env.BASE_PATH || '/',
   plugins: [react(), tailwindcss()],
   resolve: {
