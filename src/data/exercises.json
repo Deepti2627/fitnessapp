@@ -1,0 +1,1631 @@
+[
+  {
+    "id": "push-up",
+    "name": "Push-Up",
+    "muscleGroup": "chest",
+    "secondary": [
+      "triceps",
+      "shoulders"
+    ],
+    "difficulty": "beginner",
+    "equipment": [
+      "bodyweight"
+    ],
+    "mode": "reps",
+    "sets": 3,
+    "reps": 12,
+    "durationSec": 0,
+    "restSec": 60,
+    "caloriesPerSet": 6,
+    "instructions": [
+      "Place hands slightly wider than shoulder-width, body in a straight line from head to heels.",
+      "Lower your chest until it is just above the floor, elbows at roughly 45° to your torso.",
+      "Press through your palms to return to the start without letting your hips sag."
+    ],
+    "tips": [
+      "Brace your core and squeeze your glutes.",
+      "Drop to your knees to make it easier."
+    ]
+  },
+  {
+    "id": "incline-push-up",
+    "name": "Incline Push-Up",
+    "muscleGroup": "chest",
+    "secondary": [
+      "triceps"
+    ],
+    "difficulty": "beginner",
+    "equipment": [
+      "bodyweight"
+    ],
+    "mode": "reps",
+    "sets": 3,
+    "reps": 12,
+    "durationSec": 0,
+    "restSec": 45,
+    "caloriesPerSet": 5,
+    "instructions": [
+      "Place hands on a bench or sturdy surface, feet back so your body forms a straight line.",
+      "Lower your chest to the edge of the surface.",
+      "Push back up until arms are straight."
+    ],
+    "tips": [
+      "The higher the surface, the easier the movement."
+    ]
+  },
+  {
+    "id": "dumbbell-bench-press",
+    "name": "Dumbbell Bench Press",
+    "muscleGroup": "chest",
+    "secondary": [
+      "triceps",
+      "shoulders"
+    ],
+    "difficulty": "intermediate",
+    "equipment": [
+      "dumbbells",
+      "bench"
+    ],
+    "mode": "reps",
+    "sets": 4,
+    "reps": 10,
+    "durationSec": 0,
+    "restSec": 90,
+    "caloriesPerSet": 8,
+    "instructions": [
+      "Lie on a bench holding dumbbells above your chest, palms facing forward.",
+      "Lower the weights slowly until elbows are just below bench level.",
+      "Press the dumbbells back up, bringing them close together at the top."
+    ],
+    "tips": [
+      "Keep feet flat and shoulder blades pulled back.",
+      "Control the lowering phase for 2–3 seconds."
+    ]
+  },
+  {
+    "id": "barbell-bench-press",
+    "name": "Barbell Bench Press",
+    "muscleGroup": "chest",
+    "secondary": [
+      "triceps",
+      "shoulders"
+    ],
+    "difficulty": "advanced",
+    "equipment": [
+      "barbell",
+      "bench"
+    ],
+    "mode": "reps",
+    "sets": 5,
+    "reps": 5,
+    "durationSec": 0,
+    "restSec": 150,
+    "caloriesPerSet": 10,
+    "instructions": [
+      "Lie under the bar with eyes in line with it, grip slightly wider than shoulders.",
+      "Unrack, lower the bar to mid-chest with control.",
+      "Drive the bar up and slightly back over your shoulders."
+    ],
+    "tips": [
+      "Always use a spotter or safety arms for heavy sets.",
+      "Keep a slight arch and your feet planted."
+    ]
+  },
+  {
+    "id": "dumbbell-fly",
+    "name": "Dumbbell Fly",
+    "muscleGroup": "chest",
+    "secondary": [
+      "shoulders"
+    ],
+    "difficulty": "intermediate",
+    "equipment": [
+      "dumbbells",
+      "bench"
+    ],
+    "mode": "reps",
+    "sets": 3,
+    "reps": 12,
+    "durationSec": 0,
+    "restSec": 60,
+    "caloriesPerSet": 6,
+    "instructions": [
+      "Lie on a bench holding dumbbells above your chest with a slight bend in the elbows.",
+      "Open your arms in a wide arc until you feel a stretch across the chest.",
+      "Bring the weights back together by squeezing your chest."
+    ],
+    "tips": [
+      "Use lighter weights than pressing – this is a stretch-focused move."
+    ]
+  },
+  {
+    "id": "decline-push-up",
+    "name": "Decline Push-Up",
+    "muscleGroup": "chest",
+    "secondary": [
+      "shoulders",
+      "triceps"
+    ],
+    "difficulty": "intermediate",
+    "equipment": [
+      "bodyweight"
+    ],
+    "mode": "reps",
+    "sets": 3,
+    "reps": 10,
+    "durationSec": 0,
+    "restSec": 60,
+    "caloriesPerSet": 7,
+    "instructions": [
+      "Place your feet on a bench and hands on the floor.",
+      "Lower your chest towards the floor keeping a straight body line.",
+      "Push back up to straight arms."
+    ],
+    "tips": [
+      "Targets the upper chest more than a regular push-up."
+    ]
+  },
+  {
+    "id": "band-chest-press",
+    "name": "Band Chest Press",
+    "muscleGroup": "chest",
+    "secondary": [
+      "triceps"
+    ],
+    "difficulty": "beginner",
+    "equipment": [
+      "resistance_band"
+    ],
+    "mode": "reps",
+    "sets": 3,
+    "reps": 15,
+    "durationSec": 0,
+    "restSec": 45,
+    "caloriesPerSet": 5,
+    "instructions": [
+      "Anchor a band behind you at chest height and hold a handle in each hand.",
+      "Step forward until there is tension, hands by your chest.",
+      "Press forward until arms are straight, then return slowly."
+    ],
+    "tips": [
+      "Keep your wrists straight and core tight."
+    ]
+  },
+  {
+    "id": "superman-hold",
+    "name": "Superman Hold",
+    "muscleGroup": "back",
+    "secondary": [
+      "abs"
+    ],
+    "difficulty": "beginner",
+    "equipment": [
+      "bodyweight"
+    ],
+    "mode": "time",
+    "sets": 3,
+    "reps": 0,
+    "durationSec": 30,
+    "restSec": 30,
+    "caloriesPerSet": 4,
+    "instructions": [
+      "Lie face down with arms extended overhead.",
+      "Lift your arms, chest and legs off the floor at the same time.",
+      "Hold the position while breathing steadily."
+    ],
+    "tips": [
+      "Look at the floor to keep your neck neutral."
+    ]
+  },
+  {
+    "id": "bent-over-dumbbell-row",
+    "name": "Bent-Over Dumbbell Row",
+    "muscleGroup": "back",
+    "secondary": [
+      "biceps"
+    ],
+    "difficulty": "intermediate",
+    "equipment": [
+      "dumbbells"
+    ],
+    "mode": "reps",
+    "sets": 4,
+    "reps": 10,
+    "durationSec": 0,
+    "restSec": 75,
+    "caloriesPerSet": 7,
+    "instructions": [
+      "Hinge at the hips with a flat back, holding dumbbells under your shoulders.",
+      "Pull the weights towards your hips, squeezing shoulder blades together.",
+      "Lower slowly to full arm extension."
+    ],
+    "tips": [
+      "Avoid rounding your lower back.",
+      "Lead with the elbows, not the hands."
+    ]
+  },
+  {
+    "id": "pull-up",
+    "name": "Pull-Up",
+    "muscleGroup": "back",
+    "secondary": [
+      "biceps"
+    ],
+    "difficulty": "advanced",
+    "equipment": [
+      "pull_up_bar"
+    ],
+    "mode": "reps",
+    "sets": 4,
+    "reps": 8,
+    "durationSec": 0,
+    "restSec": 120,
+    "caloriesPerSet": 9,
+    "instructions": [
+      "Hang from the bar with an overhand grip slightly wider than shoulders.",
+      "Pull yourself up until your chin passes the bar.",
+      "Lower under control to a full hang."
+    ],
+    "tips": [
+      "Use a band for assistance if needed.",
+      "Avoid swinging or kipping."
+    ]
+  },
+  {
+    "id": "band-pull-apart",
+    "name": "Band Pull-Apart",
+    "muscleGroup": "back",
+    "secondary": [
+      "shoulders"
+    ],
+    "difficulty": "beginner",
+    "equipment": [
+      "resistance_band"
+    ],
+    "mode": "reps",
+    "sets": 3,
+    "reps": 15,
+    "durationSec": 0,
+    "restSec": 30,
+    "caloriesPerSet": 3,
+    "instructions": [
+      "Hold a band in front of you at shoulder height with straight arms.",
+      "Pull the band apart by moving your hands out to the sides.",
+      "Return slowly to the start."
+    ],
+    "tips": [
+      "Great for posture and shoulder health."
+    ]
+  },
+  {
+    "id": "barbell-deadlift",
+    "name": "Barbell Deadlift",
+    "muscleGroup": "back",
+    "secondary": [
+      "legs",
+      "full_body"
+    ],
+    "difficulty": "advanced",
+    "equipment": [
+      "barbell"
+    ],
+    "mode": "reps",
+    "sets": 5,
+    "reps": 5,
+    "durationSec": 0,
+    "restSec": 180,
+    "caloriesPerSet": 12,
+    "instructions": [
+      "Stand with mid-foot under the bar, grip just outside your legs.",
+      "Brace your core, flatten your back and push the floor away to stand up.",
+      "Lower the bar by hinging at the hips, keeping it close to your legs."
+    ],
+    "tips": [
+      "Never round your lower back.",
+      "Learn this with light weight first."
+    ]
+  },
+  {
+    "id": "inverted-row",
+    "name": "Inverted Row",
+    "muscleGroup": "back",
+    "secondary": [
+      "biceps"
+    ],
+    "difficulty": "intermediate",
+    "equipment": [
+      "pull_up_bar"
+    ],
+    "mode": "reps",
+    "sets": 3,
+    "reps": 10,
+    "durationSec": 0,
+    "restSec": 60,
+    "caloriesPerSet": 6,
+    "instructions": [
+      "Hang under a low bar or sturdy table with body straight and heels on the floor.",
+      "Pull your chest to the bar.",
+      "Lower slowly back down."
+    ],
+    "tips": [
+      "Bend your knees to make it easier."
+    ]
+  },
+  {
+    "id": "lat-pulldown",
+    "name": "Lat Pulldown",
+    "muscleGroup": "back",
+    "secondary": [
+      "biceps"
+    ],
+    "difficulty": "beginner",
+    "equipment": [
+      "machine"
+    ],
+    "mode": "reps",
+    "sets": 3,
+    "reps": 12,
+    "durationSec": 0,
+    "restSec": 60,
+    "caloriesPerSet": 6,
+    "instructions": [
+      "Sit at the machine and grip the bar wider than shoulders.",
+      "Pull the bar down to your upper chest while leaning back slightly.",
+      "Let the bar rise back up under control."
+    ],
+    "tips": [
+      "Do not pull behind your neck."
+    ]
+  },
+  {
+    "id": "dumbbell-shoulder-press",
+    "name": "Dumbbell Shoulder Press",
+    "muscleGroup": "shoulders",
+    "secondary": [
+      "triceps"
+    ],
+    "difficulty": "intermediate",
+    "equipment": [
+      "dumbbells"
+    ],
+    "mode": "reps",
+    "sets": 4,
+    "reps": 10,
+    "durationSec": 0,
+    "restSec": 75,
+    "caloriesPerSet": 7,
+    "instructions": [
+      "Hold dumbbells at shoulder height, palms facing forward.",
+      "Press the weights overhead until arms are straight.",
+      "Lower back to shoulder height with control."
+    ],
+    "tips": [
+      "Do not arch your lower back; squeeze your glutes."
+    ]
+  },
+  {
+    "id": "pike-push-up",
+    "name": "Pike Push-Up",
+    "muscleGroup": "shoulders",
+    "secondary": [
+      "triceps"
+    ],
+    "difficulty": "intermediate",
+    "equipment": [
+      "bodyweight"
+    ],
+    "mode": "reps",
+    "sets": 3,
+    "reps": 10,
+    "durationSec": 0,
+    "restSec": 60,
+    "caloriesPerSet": 6,
+    "instructions": [
+      "Start in a downward-dog position with hips high.",
+      "Bend your elbows to lower the top of your head towards the floor.",
+      "Press back up to straight arms."
+    ],
+    "tips": [
+      "Elevate your feet to progress towards handstand push-ups."
+    ]
+  },
+  {
+    "id": "lateral-raise",
+    "name": "Lateral Raise",
+    "muscleGroup": "shoulders",
+    "secondary": [],
+    "difficulty": "beginner",
+    "equipment": [
+      "dumbbells"
+    ],
+    "mode": "reps",
+    "sets": 3,
+    "reps": 12,
+    "durationSec": 0,
+    "restSec": 45,
+    "caloriesPerSet": 4,
+    "instructions": [
+      "Stand holding light dumbbells at your sides.",
+      "Raise your arms out to the sides until they are level with your shoulders.",
+      "Lower slowly."
+    ],
+    "tips": [
+      "Lead with your elbows and keep a slight bend in them."
+    ]
+  },
+  {
+    "id": "band-overhead-press",
+    "name": "Band Overhead Press",
+    "muscleGroup": "shoulders",
+    "secondary": [
+      "triceps"
+    ],
+    "difficulty": "beginner",
+    "equipment": [
+      "resistance_band"
+    ],
+    "mode": "reps",
+    "sets": 3,
+    "reps": 12,
+    "durationSec": 0,
+    "restSec": 45,
+    "caloriesPerSet": 4,
+    "instructions": [
+      "Stand on the band and hold the handles at shoulder height.",
+      "Press overhead until arms are straight.",
+      "Lower slowly back to the shoulders."
+    ],
+    "tips": [
+      "Keep ribs down and core braced."
+    ]
+  },
+  {
+    "id": "arnold-press",
+    "name": "Arnold Press",
+    "muscleGroup": "shoulders",
+    "secondary": [
+      "triceps"
+    ],
+    "difficulty": "advanced",
+    "equipment": [
+      "dumbbells"
+    ],
+    "mode": "reps",
+    "sets": 4,
+    "reps": 10,
+    "durationSec": 0,
+    "restSec": 90,
+    "caloriesPerSet": 8,
+    "instructions": [
+      "Hold dumbbells in front of your shoulders, palms facing you.",
+      "Rotate your palms forward as you press overhead.",
+      "Reverse the movement on the way down."
+    ],
+    "tips": [
+      "Use a moderate weight and smooth rotation."
+    ]
+  },
+  {
+    "id": "plank-shoulder-tap",
+    "name": "Plank Shoulder Tap",
+    "muscleGroup": "shoulders",
+    "secondary": [
+      "abs"
+    ],
+    "difficulty": "beginner",
+    "equipment": [
+      "bodyweight"
+    ],
+    "mode": "reps",
+    "sets": 3,
+    "reps": 20,
+    "durationSec": 0,
+    "restSec": 30,
+    "caloriesPerSet": 4,
+    "instructions": [
+      "Start in a high plank with feet hip-width apart.",
+      "Lift one hand and tap the opposite shoulder.",
+      "Alternate sides while keeping hips still."
+    ],
+    "tips": [
+      "Widen your feet for more stability."
+    ]
+  },
+  {
+    "id": "dumbbell-bicep-curl",
+    "name": "Dumbbell Bicep Curl",
+    "muscleGroup": "biceps",
+    "secondary": [],
+    "difficulty": "beginner",
+    "equipment": [
+      "dumbbells"
+    ],
+    "mode": "reps",
+    "sets": 3,
+    "reps": 12,
+    "durationSec": 0,
+    "restSec": 45,
+    "caloriesPerSet": 4,
+    "instructions": [
+      "Stand holding dumbbells at your sides, palms forward.",
+      "Curl the weights up by bending your elbows.",
+      "Lower slowly to full extension."
+    ],
+    "tips": [
+      "Keep elbows pinned to your sides – no swinging."
+    ]
+  },
+  {
+    "id": "hammer-curl",
+    "name": "Hammer Curl",
+    "muscleGroup": "biceps",
+    "secondary": [],
+    "difficulty": "beginner",
+    "equipment": [
+      "dumbbells"
+    ],
+    "mode": "reps",
+    "sets": 3,
+    "reps": 12,
+    "durationSec": 0,
+    "restSec": 45,
+    "caloriesPerSet": 4,
+    "instructions": [
+      "Hold dumbbells with palms facing each other.",
+      "Curl the weights up keeping the neutral grip.",
+      "Lower with control."
+    ],
+    "tips": [
+      "Also works the forearms."
+    ]
+  },
+  {
+    "id": "band-bicep-curl",
+    "name": "Band Bicep Curl",
+    "muscleGroup": "biceps",
+    "secondary": [],
+    "difficulty": "beginner",
+    "equipment": [
+      "resistance_band"
+    ],
+    "mode": "reps",
+    "sets": 3,
+    "reps": 15,
+    "durationSec": 0,
+    "restSec": 30,
+    "caloriesPerSet": 3,
+    "instructions": [
+      "Stand on the band holding the handles, palms up.",
+      "Curl your hands towards your shoulders.",
+      "Lower slowly."
+    ],
+    "tips": [
+      "Shorten the band for more resistance."
+    ]
+  },
+  {
+    "id": "barbell-curl",
+    "name": "Barbell Curl",
+    "muscleGroup": "biceps",
+    "secondary": [],
+    "difficulty": "intermediate",
+    "equipment": [
+      "barbell"
+    ],
+    "mode": "reps",
+    "sets": 4,
+    "reps": 10,
+    "durationSec": 0,
+    "restSec": 60,
+    "caloriesPerSet": 5,
+    "instructions": [
+      "Hold a barbell at shoulder-width with palms up.",
+      "Curl the bar to your upper chest.",
+      "Lower slowly to full extension."
+    ],
+    "tips": [
+      "Avoid leaning back to lift heavier."
+    ]
+  },
+  {
+    "id": "chin-up",
+    "name": "Chin-Up",
+    "muscleGroup": "biceps",
+    "secondary": [
+      "back"
+    ],
+    "difficulty": "advanced",
+    "equipment": [
+      "pull_up_bar"
+    ],
+    "mode": "reps",
+    "sets": 4,
+    "reps": 8,
+    "durationSec": 0,
+    "restSec": 120,
+    "caloriesPerSet": 8,
+    "instructions": [
+      "Hang from a bar with palms facing you, hands shoulder-width.",
+      "Pull up until your chin clears the bar.",
+      "Lower to a full hang."
+    ],
+    "tips": [
+      "Squeeze your biceps at the top."
+    ]
+  },
+  {
+    "id": "concentration-curl",
+    "name": "Concentration Curl",
+    "muscleGroup": "biceps",
+    "secondary": [],
+    "difficulty": "intermediate",
+    "equipment": [
+      "dumbbells"
+    ],
+    "mode": "reps",
+    "sets": 3,
+    "reps": 10,
+    "durationSec": 0,
+    "restSec": 45,
+    "caloriesPerSet": 4,
+    "instructions": [
+      "Sit on a bench, elbow resting against the inside of your thigh.",
+      "Curl the dumbbell towards your shoulder.",
+      "Lower slowly."
+    ],
+    "tips": [
+      "Focus on a slow, controlled squeeze."
+    ]
+  },
+  {
+    "id": "bench-dip",
+    "name": "Bench Dip",
+    "muscleGroup": "triceps",
+    "secondary": [
+      "chest"
+    ],
+    "difficulty": "beginner",
+    "equipment": [
+      "bodyweight"
+    ],
+    "mode": "reps",
+    "sets": 3,
+    "reps": 12,
+    "durationSec": 0,
+    "restSec": 45,
+    "caloriesPerSet": 5,
+    "instructions": [
+      "Sit on the edge of a bench, hands beside your hips.",
+      "Slide off and lower your body by bending your elbows to about 90°.",
+      "Press back up until your arms are straight."
+    ],
+    "tips": [
+      "Keep your back close to the bench.",
+      "Bend your knees to make it easier."
+    ]
+  },
+  {
+    "id": "diamond-push-up",
+    "name": "Diamond Push-Up",
+    "muscleGroup": "triceps",
+    "secondary": [
+      "chest"
+    ],
+    "difficulty": "intermediate",
+    "equipment": [
+      "bodyweight"
+    ],
+    "mode": "reps",
+    "sets": 3,
+    "reps": 10,
+    "durationSec": 0,
+    "restSec": 60,
+    "caloriesPerSet": 6,
+    "instructions": [
+      "Get into a push-up position with hands together under your chest, forming a diamond.",
+      "Lower your chest towards your hands.",
+      "Push back up."
+    ],
+    "tips": [
+      "Keep elbows close to your body."
+    ]
+  },
+  {
+    "id": "overhead-dumbbell-extension",
+    "name": "Overhead Dumbbell Extension",
+    "muscleGroup": "triceps",
+    "secondary": [],
+    "difficulty": "beginner",
+    "equipment": [
+      "dumbbells"
+    ],
+    "mode": "reps",
+    "sets": 3,
+    "reps": 12,
+    "durationSec": 0,
+    "restSec": 45,
+    "caloriesPerSet": 4,
+    "instructions": [
+      "Hold one dumbbell with both hands above your head.",
+      "Lower it behind your head by bending your elbows.",
+      "Extend your arms back to the top."
+    ],
+    "tips": [
+      "Keep your elbows pointing forward."
+    ]
+  },
+  {
+    "id": "band-tricep-pushdown",
+    "name": "Band Tricep Pushdown",
+    "muscleGroup": "triceps",
+    "secondary": [],
+    "difficulty": "beginner",
+    "equipment": [
+      "resistance_band"
+    ],
+    "mode": "reps",
+    "sets": 3,
+    "reps": 15,
+    "durationSec": 0,
+    "restSec": 30,
+    "caloriesPerSet": 3,
+    "instructions": [
+      "Anchor a band high and hold it with both hands.",
+      "Push down until your arms are straight.",
+      "Return slowly, elbows staying at your sides."
+    ],
+    "tips": [
+      "Do not let your elbows flare."
+    ]
+  },
+  {
+    "id": "close-grip-bench-press",
+    "name": "Close-Grip Bench Press",
+    "muscleGroup": "triceps",
+    "secondary": [
+      "chest"
+    ],
+    "difficulty": "advanced",
+    "equipment": [
+      "barbell",
+      "bench"
+    ],
+    "mode": "reps",
+    "sets": 4,
+    "reps": 8,
+    "durationSec": 0,
+    "restSec": 120,
+    "caloriesPerSet": 8,
+    "instructions": [
+      "Lie on a bench and grip the bar at shoulder width.",
+      "Lower the bar to your lower chest, elbows tucked.",
+      "Press back up to lockout."
+    ],
+    "tips": [
+      "Use a spotter for heavy sets."
+    ]
+  },
+  {
+    "id": "tricep-kickback",
+    "name": "Tricep Kickback",
+    "muscleGroup": "triceps",
+    "secondary": [],
+    "difficulty": "intermediate",
+    "equipment": [
+      "dumbbells"
+    ],
+    "mode": "reps",
+    "sets": 3,
+    "reps": 12,
+    "durationSec": 0,
+    "restSec": 45,
+    "caloriesPerSet": 4,
+    "instructions": [
+      "Hinge forward holding a dumbbell, upper arm parallel to the floor.",
+      "Extend your elbow until your arm is straight behind you.",
+      "Return slowly."
+    ],
+    "tips": [
+      "Keep your upper arm still."
+    ]
+  },
+  {
+    "id": "bodyweight-squat",
+    "name": "Bodyweight Squat",
+    "muscleGroup": "legs",
+    "secondary": [
+      "abs"
+    ],
+    "difficulty": "beginner",
+    "equipment": [
+      "bodyweight"
+    ],
+    "mode": "reps",
+    "sets": 3,
+    "reps": 15,
+    "durationSec": 0,
+    "restSec": 45,
+    "caloriesPerSet": 6,
+    "instructions": [
+      "Stand with feet shoulder-width apart, toes slightly turned out.",
+      "Push your hips back and bend your knees to lower as if sitting into a chair.",
+      "Drive through your heels to stand back up."
+    ],
+    "tips": [
+      "Keep your chest up and knees tracking over toes."
+    ]
+  },
+  {
+    "id": "walking-lunge",
+    "name": "Walking Lunge",
+    "muscleGroup": "legs",
+    "secondary": [],
+    "difficulty": "beginner",
+    "equipment": [
+      "bodyweight"
+    ],
+    "mode": "reps",
+    "sets": 3,
+    "reps": 12,
+    "durationSec": 0,
+    "restSec": 45,
+    "caloriesPerSet": 7,
+    "instructions": [
+      "Step forward and lower until both knees are bent to about 90°.",
+      "Push through the front heel and step the back leg forward into the next lunge.",
+      "Alternate legs as you move forward."
+    ],
+    "tips": [
+      "Keep your torso upright."
+    ]
+  },
+  {
+    "id": "glute-bridge",
+    "name": "Glute Bridge",
+    "muscleGroup": "legs",
+    "secondary": [
+      "abs"
+    ],
+    "difficulty": "beginner",
+    "equipment": [
+      "bodyweight"
+    ],
+    "mode": "reps",
+    "sets": 3,
+    "reps": 15,
+    "durationSec": 0,
+    "restSec": 30,
+    "caloriesPerSet": 4,
+    "instructions": [
+      "Lie on your back with knees bent and feet flat.",
+      "Drive through your heels to lift your hips until your body is straight from shoulders to knees.",
+      "Lower slowly."
+    ],
+    "tips": [
+      "Squeeze your glutes at the top for a second."
+    ]
+  },
+  {
+    "id": "goblet-squat",
+    "name": "Goblet Squat",
+    "muscleGroup": "legs",
+    "secondary": [
+      "abs"
+    ],
+    "difficulty": "intermediate",
+    "equipment": [
+      "dumbbells"
+    ],
+    "mode": "reps",
+    "sets": 4,
+    "reps": 12,
+    "durationSec": 0,
+    "restSec": 75,
+    "caloriesPerSet": 8,
+    "instructions": [
+      "Hold a dumbbell or kettlebell at your chest.",
+      "Squat down keeping your elbows inside your knees.",
+      "Stand back up by driving through your heels."
+    ],
+    "tips": [
+      "Go as deep as you can with a flat back."
+    ]
+  },
+  {
+    "id": "barbell-back-squat",
+    "name": "Barbell Back Squat",
+    "muscleGroup": "legs",
+    "secondary": [
+      "abs",
+      "back"
+    ],
+    "difficulty": "advanced",
+    "equipment": [
+      "barbell"
+    ],
+    "mode": "reps",
+    "sets": 5,
+    "reps": 5,
+    "durationSec": 0,
+    "restSec": 180,
+    "caloriesPerSet": 12,
+    "instructions": [
+      "Place the bar across your upper back and step out of the rack.",
+      "Brace and squat down until thighs are at least parallel to the floor.",
+      "Drive back up to standing."
+    ],
+    "tips": [
+      "Use safety bars.",
+      "Keep your knees in line with your toes."
+    ]
+  },
+  {
+    "id": "romanian-deadlift",
+    "name": "Romanian Deadlift",
+    "muscleGroup": "legs",
+    "secondary": [
+      "back"
+    ],
+    "difficulty": "intermediate",
+    "equipment": [
+      "dumbbells"
+    ],
+    "mode": "reps",
+    "sets": 4,
+    "reps": 10,
+    "durationSec": 0,
+    "restSec": 90,
+    "caloriesPerSet": 8,
+    "instructions": [
+      "Hold the weight in front of your thighs with soft knees.",
+      "Hinge at the hips, sliding the weight down your legs until you feel a hamstring stretch.",
+      "Drive your hips forward to stand tall."
+    ],
+    "tips": [
+      "Keep the weight close and your back flat."
+    ]
+  },
+  {
+    "id": "bulgarian-split-squat",
+    "name": "Bulgarian Split Squat",
+    "muscleGroup": "legs",
+    "secondary": [],
+    "difficulty": "advanced",
+    "equipment": [
+      "dumbbells",
+      "bench"
+    ],
+    "mode": "reps",
+    "sets": 3,
+    "reps": 10,
+    "durationSec": 0,
+    "restSec": 75,
+    "caloriesPerSet": 8,
+    "instructions": [
+      "Stand in front of a bench and place one foot behind you on it.",
+      "Lower until your front thigh is about parallel to the floor.",
+      "Drive up through the front heel. Complete all reps, then switch legs."
+    ],
+    "tips": [
+      "Lean slightly forward to work the glutes more."
+    ]
+  },
+  {
+    "id": "wall-sit",
+    "name": "Wall Sit",
+    "muscleGroup": "legs",
+    "secondary": [],
+    "difficulty": "beginner",
+    "equipment": [
+      "bodyweight"
+    ],
+    "mode": "time",
+    "sets": 3,
+    "reps": 0,
+    "durationSec": 40,
+    "restSec": 45,
+    "caloriesPerSet": 5,
+    "instructions": [
+      "Lean your back against a wall and slide down until your knees are at 90°.",
+      "Hold the position with your weight in your heels.",
+      "Stand up to finish."
+    ],
+    "tips": [
+      "Keep your back flat against the wall."
+    ]
+  },
+  {
+    "id": "leg-press",
+    "name": "Leg Press",
+    "muscleGroup": "legs",
+    "secondary": [],
+    "difficulty": "beginner",
+    "equipment": [
+      "machine"
+    ],
+    "mode": "reps",
+    "sets": 3,
+    "reps": 12,
+    "durationSec": 0,
+    "restSec": 90,
+    "caloriesPerSet": 8,
+    "instructions": [
+      "Sit in the machine with feet shoulder-width apart on the platform.",
+      "Lower the platform until your knees are at about 90°.",
+      "Press back up without locking your knees."
+    ],
+    "tips": [
+      "Keep your lower back pressed into the seat."
+    ]
+  },
+  {
+    "id": "calf-raise",
+    "name": "Calf Raise",
+    "muscleGroup": "legs",
+    "secondary": [],
+    "difficulty": "beginner",
+    "equipment": [
+      "bodyweight"
+    ],
+    "mode": "reps",
+    "sets": 3,
+    "reps": 20,
+    "durationSec": 0,
+    "restSec": 30,
+    "caloriesPerSet": 3,
+    "instructions": [
+      "Stand with the balls of your feet on a step or flat floor.",
+      "Rise up onto your toes as high as possible.",
+      "Lower slowly below the step level if using one."
+    ],
+    "tips": [
+      "Hold a dumbbell for added resistance."
+    ]
+  },
+  {
+    "id": "plank",
+    "name": "Plank",
+    "muscleGroup": "abs",
+    "secondary": [
+      "shoulders"
+    ],
+    "difficulty": "beginner",
+    "equipment": [
+      "bodyweight"
+    ],
+    "mode": "time",
+    "sets": 3,
+    "reps": 0,
+    "durationSec": 40,
+    "restSec": 30,
+    "caloriesPerSet": 4,
+    "instructions": [
+      "Rest on your forearms and toes with elbows under shoulders.",
+      "Keep your body in a straight line from head to heels.",
+      "Hold while breathing steadily."
+    ],
+    "tips": [
+      "Do not let your hips sag or pike up."
+    ]
+  },
+  {
+    "id": "crunch",
+    "name": "Crunch",
+    "muscleGroup": "abs",
+    "secondary": [],
+    "difficulty": "beginner",
+    "equipment": [
+      "bodyweight"
+    ],
+    "mode": "reps",
+    "sets": 3,
+    "reps": 20,
+    "durationSec": 0,
+    "restSec": 30,
+    "caloriesPerSet": 3,
+    "instructions": [
+      "Lie on your back with knees bent and hands at your temples.",
+      "Curl your shoulders off the floor by contracting your abs.",
+      "Lower slowly."
+    ],
+    "tips": [
+      "Do not pull on your neck."
+    ]
+  },
+  {
+    "id": "bicycle-crunch",
+    "name": "Bicycle Crunch",
+    "muscleGroup": "abs",
+    "secondary": [],
+    "difficulty": "beginner",
+    "equipment": [
+      "bodyweight"
+    ],
+    "mode": "reps",
+    "sets": 3,
+    "reps": 20,
+    "durationSec": 0,
+    "restSec": 30,
+    "caloriesPerSet": 4,
+    "instructions": [
+      "Lie on your back with hands behind your head and legs raised.",
+      "Bring one elbow towards the opposite knee while extending the other leg.",
+      "Alternate sides in a pedalling motion."
+    ],
+    "tips": [
+      "Move slowly for better control."
+    ]
+  },
+  {
+    "id": "hanging-leg-raise",
+    "name": "Hanging Leg Raise",
+    "muscleGroup": "abs",
+    "secondary": [],
+    "difficulty": "advanced",
+    "equipment": [
+      "pull_up_bar"
+    ],
+    "mode": "reps",
+    "sets": 3,
+    "reps": 12,
+    "durationSec": 0,
+    "restSec": 60,
+    "caloriesPerSet": 5,
+    "instructions": [
+      "Hang from a bar with straight arms.",
+      "Raise your legs until they are parallel to the floor or higher.",
+      "Lower slowly without swinging."
+    ],
+    "tips": [
+      "Bend your knees to make it easier."
+    ]
+  },
+  {
+    "id": "russian-twist",
+    "name": "Russian Twist",
+    "muscleGroup": "abs",
+    "secondary": [],
+    "difficulty": "intermediate",
+    "equipment": [
+      "bodyweight"
+    ],
+    "mode": "reps",
+    "sets": 3,
+    "reps": 20,
+    "durationSec": 0,
+    "restSec": 30,
+    "caloriesPerSet": 4,
+    "instructions": [
+      "Sit with knees bent and lean back slightly, feet lifted if possible.",
+      "Rotate your torso to touch the floor beside each hip.",
+      "Alternate sides."
+    ],
+    "tips": [
+      "Hold a weight to increase difficulty."
+    ]
+  },
+  {
+    "id": "dead-bug",
+    "name": "Dead Bug",
+    "muscleGroup": "abs",
+    "secondary": [],
+    "difficulty": "beginner",
+    "equipment": [
+      "bodyweight"
+    ],
+    "mode": "reps",
+    "sets": 3,
+    "reps": 12,
+    "durationSec": 0,
+    "restSec": 30,
+    "caloriesPerSet": 3,
+    "instructions": [
+      "Lie on your back with arms pointing up and knees bent at 90° above your hips.",
+      "Lower the opposite arm and leg towards the floor.",
+      "Return and switch sides."
+    ],
+    "tips": [
+      "Press your lower back into the floor throughout."
+    ]
+  },
+  {
+    "id": "side-plank",
+    "name": "Side Plank",
+    "muscleGroup": "abs",
+    "secondary": [],
+    "difficulty": "intermediate",
+    "equipment": [
+      "bodyweight"
+    ],
+    "mode": "time",
+    "sets": 3,
+    "reps": 0,
+    "durationSec": 30,
+    "restSec": 30,
+    "caloriesPerSet": 4,
+    "instructions": [
+      "Lie on your side and prop yourself up on one forearm.",
+      "Lift your hips so your body forms a straight line.",
+      "Hold, then switch sides on the next set."
+    ],
+    "tips": [
+      "Stack your feet or stagger them for balance."
+    ]
+  },
+  {
+    "id": "burpee",
+    "name": "Burpee",
+    "muscleGroup": "full_body",
+    "secondary": [
+      "cardio",
+      "chest",
+      "legs"
+    ],
+    "difficulty": "intermediate",
+    "equipment": [
+      "bodyweight"
+    ],
+    "mode": "reps",
+    "sets": 3,
+    "reps": 10,
+    "durationSec": 0,
+    "restSec": 60,
+    "caloriesPerSet": 10,
+    "instructions": [
+      "From standing, squat down and place your hands on the floor.",
+      "Jump your feet back into a plank and perform a push-up.",
+      "Jump your feet forward and explode up into a jump."
+    ],
+    "tips": [
+      "Step back instead of jumping to make it easier."
+    ]
+  },
+  {
+    "id": "kettlebell-swing",
+    "name": "Kettlebell Swing",
+    "muscleGroup": "full_body",
+    "secondary": [
+      "legs",
+      "back"
+    ],
+    "difficulty": "intermediate",
+    "equipment": [
+      "kettlebell"
+    ],
+    "mode": "reps",
+    "sets": 4,
+    "reps": 15,
+    "durationSec": 0,
+    "restSec": 60,
+    "caloriesPerSet": 10,
+    "instructions": [
+      "Stand with feet wider than hips holding a kettlebell with both hands.",
+      "Hinge and swing the bell between your legs.",
+      "Drive your hips forward to swing it to chest height."
+    ],
+    "tips": [
+      "Power comes from the hips, not the arms."
+    ]
+  },
+  {
+    "id": "dumbbell-thruster",
+    "name": "Dumbbell Thruster",
+    "muscleGroup": "full_body",
+    "secondary": [
+      "legs",
+      "shoulders"
+    ],
+    "difficulty": "intermediate",
+    "equipment": [
+      "dumbbells"
+    ],
+    "mode": "reps",
+    "sets": 4,
+    "reps": 10,
+    "durationSec": 0,
+    "restSec": 75,
+    "caloriesPerSet": 10,
+    "instructions": [
+      "Hold dumbbells at your shoulders and squat down.",
+      "Drive up explosively and press the dumbbells overhead.",
+      "Lower the weights back to your shoulders as you go into the next squat."
+    ],
+    "tips": [
+      "Use the momentum from your legs."
+    ]
+  },
+  {
+    "id": "bear-crawl",
+    "name": "Bear Crawl",
+    "muscleGroup": "full_body",
+    "secondary": [
+      "shoulders",
+      "abs"
+    ],
+    "difficulty": "beginner",
+    "equipment": [
+      "bodyweight"
+    ],
+    "mode": "time",
+    "sets": 3,
+    "reps": 0,
+    "durationSec": 30,
+    "restSec": 45,
+    "caloriesPerSet": 6,
+    "instructions": [
+      "Start on hands and knees, then lift your knees an inch off the floor.",
+      "Crawl forward moving opposite hand and foot together.",
+      "Keep your back flat and hips low."
+    ],
+    "tips": [
+      "Move slowly and with control."
+    ]
+  },
+  {
+    "id": "man-maker",
+    "name": "Man Maker",
+    "muscleGroup": "full_body",
+    "secondary": [
+      "chest",
+      "back",
+      "shoulders",
+      "legs"
+    ],
+    "difficulty": "advanced",
+    "equipment": [
+      "dumbbells"
+    ],
+    "mode": "reps",
+    "sets": 3,
+    "reps": 8,
+    "durationSec": 0,
+    "restSec": 90,
+    "caloriesPerSet": 12,
+    "instructions": [
+      "Start in a plank holding dumbbells and do a push-up.",
+      "Row each dumbbell, then jump your feet in.",
+      "Clean the weights to your shoulders and press overhead."
+    ],
+    "tips": [
+      "Use light dumbbells – this is very demanding."
+    ]
+  },
+  {
+    "id": "inchworm",
+    "name": "Inchworm",
+    "muscleGroup": "full_body",
+    "secondary": [
+      "abs",
+      "shoulders"
+    ],
+    "difficulty": "beginner",
+    "equipment": [
+      "bodyweight"
+    ],
+    "mode": "reps",
+    "sets": 3,
+    "reps": 8,
+    "durationSec": 0,
+    "restSec": 30,
+    "caloriesPerSet": 5,
+    "instructions": [
+      "Stand tall and fold forward to place your hands on the floor.",
+      "Walk your hands out to a plank position.",
+      "Walk your hands back to your feet and stand up."
+    ],
+    "tips": [
+      "Bend your knees slightly if your hamstrings are tight."
+    ]
+  },
+  {
+    "id": "jumping-jacks",
+    "name": "Jumping Jacks",
+    "muscleGroup": "cardio",
+    "secondary": [
+      "full_body"
+    ],
+    "difficulty": "beginner",
+    "equipment": [
+      "bodyweight"
+    ],
+    "mode": "time",
+    "sets": 3,
+    "reps": 0,
+    "durationSec": 45,
+    "restSec": 30,
+    "caloriesPerSet": 8,
+    "instructions": [
+      "Stand with feet together and arms at your sides.",
+      "Jump your feet out while raising your arms overhead.",
+      "Jump back to the start and repeat at a steady pace."
+    ],
+    "tips": [
+      "Step side to side for a low-impact version."
+    ]
+  },
+  {
+    "id": "high-knees",
+    "name": "High Knees",
+    "muscleGroup": "cardio",
+    "secondary": [
+      "legs",
+      "abs"
+    ],
+    "difficulty": "beginner",
+    "equipment": [
+      "bodyweight"
+    ],
+    "mode": "time",
+    "sets": 3,
+    "reps": 0,
+    "durationSec": 30,
+    "restSec": 30,
+    "caloriesPerSet": 8,
+    "instructions": [
+      "Run on the spot, driving your knees up to hip height.",
+      "Pump your arms in rhythm.",
+      "Stay on the balls of your feet."
+    ],
+    "tips": [
+      "Keep your torso tall."
+    ]
+  },
+  {
+    "id": "mountain-climbers",
+    "name": "Mountain Climbers",
+    "muscleGroup": "cardio",
+    "secondary": [
+      "abs",
+      "shoulders"
+    ],
+    "difficulty": "intermediate",
+    "equipment": [
+      "bodyweight"
+    ],
+    "mode": "time",
+    "sets": 3,
+    "reps": 0,
+    "durationSec": 40,
+    "restSec": 30,
+    "caloriesPerSet": 9,
+    "instructions": [
+      "Start in a high plank.",
+      "Drive one knee towards your chest, then quickly switch legs.",
+      "Keep alternating at a fast pace."
+    ],
+    "tips": [
+      "Keep hips level with your shoulders."
+    ]
+  },
+  {
+    "id": "skater-jumps",
+    "name": "Skater Jumps",
+    "muscleGroup": "cardio",
+    "secondary": [
+      "legs"
+    ],
+    "difficulty": "intermediate",
+    "equipment": [
+      "bodyweight"
+    ],
+    "mode": "time",
+    "sets": 3,
+    "reps": 0,
+    "durationSec": 40,
+    "restSec": 30,
+    "caloriesPerSet": 9,
+    "instructions": [
+      "Jump sideways onto one leg, swinging the other leg behind you.",
+      "Land softly and immediately jump to the other side.",
+      "Keep a steady rhythm."
+    ],
+    "tips": [
+      "Touch the floor with your hand for more range."
+    ]
+  },
+  {
+    "id": "jump-squat",
+    "name": "Jump Squat",
+    "muscleGroup": "cardio",
+    "secondary": [
+      "legs"
+    ],
+    "difficulty": "intermediate",
+    "equipment": [
+      "bodyweight"
+    ],
+    "mode": "reps",
+    "sets": 3,
+    "reps": 15,
+    "durationSec": 0,
+    "restSec": 45,
+    "caloriesPerSet": 9,
+    "instructions": [
+      "Squat down with feet shoulder-width apart.",
+      "Explode upwards into a jump.",
+      "Land softly and go straight into the next squat."
+    ],
+    "tips": [
+      "Land with soft knees to protect your joints."
+    ]
+  },
+  {
+    "id": "brisk-walk",
+    "name": "Brisk Walk",
+    "muscleGroup": "cardio",
+    "secondary": [
+      "legs"
+    ],
+    "difficulty": "beginner",
+    "equipment": [
+      "bodyweight"
+    ],
+    "mode": "time",
+    "sets": 1,
+    "reps": 0,
+    "durationSec": 600,
+    "restSec": 0,
+    "caloriesPerSet": 45,
+    "instructions": [
+      "Walk at a pace where you can talk but not sing.",
+      "Swing your arms naturally.",
+      "Keep a tall posture and steady breathing."
+    ],
+    "tips": [
+      "Ideal for active recovery days."
+    ]
+  },
+  {
+    "id": "jump-rope",
+    "name": "Jump Rope",
+    "muscleGroup": "cardio",
+    "secondary": [
+      "legs",
+      "shoulders"
+    ],
+    "difficulty": "intermediate",
+    "equipment": [
+      "bodyweight"
+    ],
+    "mode": "time",
+    "sets": 4,
+    "reps": 0,
+    "durationSec": 60,
+    "restSec": 45,
+    "caloriesPerSet": 12,
+    "instructions": [
+      "Hold the handles at hip height and swing the rope with your wrists.",
+      "Jump just high enough to clear the rope.",
+      "Land softly on the balls of your feet."
+    ],
+    "tips": [
+      "No rope? Mimic the motion – it still works."
+    ]
+  },
+  {
+    "id": "sprint-intervals",
+    "name": "Sprint Intervals",
+    "muscleGroup": "cardio",
+    "secondary": [
+      "legs"
+    ],
+    "difficulty": "advanced",
+    "equipment": [
+      "bodyweight"
+    ],
+    "mode": "time",
+    "sets": 6,
+    "reps": 0,
+    "durationSec": 30,
+    "restSec": 60,
+    "caloriesPerSet": 12,
+    "instructions": [
+      "Warm up thoroughly first.",
+      "Sprint at near-maximum effort for the work interval.",
+      "Walk or rest during the recovery interval."
+    ],
+    "tips": [
+      "Only attempt after building a base of fitness."
+    ]
+  }
+]

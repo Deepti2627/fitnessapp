@@ -1,0 +1,128 @@
+@import 'tailwindcss';
+@import '@fontsource-variable/inter-tight';
+@import '@fontsource/barlow-condensed/500.css';
+@import '@fontsource/barlow-condensed/600.css';
+@import '@fontsource/barlow-condensed/700.css';
+
+/*
+ * FitTrack design tokens.
+ * Light mode is the default; dark mode overrides the same tokens under [data-mode='dark'].
+ * Accent tokens (--color-lime-*, --color-accent-ink, --color-on-accent, --color-chart-accent)
+ * are set at runtime by src/lib/theme.ts from the chosen colour theme.
+ *
+ * Note: in light mode --color-white is deliberately the dark ink, so the translucent
+ * "white/[x]" overlay utilities used for hairlines and tints darken a light surface.
+ * Use bg-[#fff] for a literal white.
+ */
+@theme {
+  --font-sans: 'Inter Tight Variable', ui-sans-serif, system-ui, sans-serif;
+  --font-display: 'Barlow Condensed', 'Inter Tight Variable', ui-sans-serif, sans-serif;
+
+  /* Surfaces (light) */
+  --color-ink-950: #f5f7f1; /* page */
+  --color-ink-900: #ffffff; /* navigation */
+  --color-ink-850: #ffffff; /* cards */
+  --color-ink-800: #f7f8f4; /* inputs, inner wells */
+  --color-ink-750: #f0f2eb; /* tooltips, chat bubbles */
+  --color-ink-700: #ebeee5; /* secondary buttons */
+  --color-ink-600: #dadfd3; /* tracks */
+  --color-ink-500: #c4c9bc;
+  --color-white: #20251d;
+  --color-border: #e8ebe3;
+  --color-scrim: rgb(32 37 29 / 0.45);
+
+  /* Text */
+  --color-fg: #20251d;
+  --color-fg-muted: #5c6257;
+  --color-fg-subtle: #777d72;
+
+  /* Accent (overridden at runtime) */
+  --color-lime-400: #b9f432;
+  --color-lime-500: #a8e21f;
+  --color-accent-ink: #4a6b00;
+  --color-on-accent: #20251d;
+  --color-chart-accent: #6f9f0c;
+
+  /* Data & meaning */
+  --color-series-blue: #3a8fd8; /* exercise */
+  --color-series-orange: #f28a35; /* calories, movement */
+  --color-series-aqua: #269b70; /* water, health */
+  --color-blue-ink: #2266a6;
+  --color-orange-ink: #b4570f;
+  --color-green-ink: #1d7a57;
+  --color-warn: #d48806;
+  --color-danger: #d64545;
+  --color-chart-grid: rgb(32 37 29 / 0.07);
+  --color-chart-cursor: rgb(32 37 29 / 0.04);
+
+  /* Shape & depth */
+  --radius-card: 1.125rem;
+  --shadow-card: 0 1px 2px rgb(32 37 29 / 0.04), 0 12px 32px -20px rgb(32 37 29 / 0.22);
+  --shadow-pop: 0 2px 4px rgb(32 37 29 / 0.05), 0 22px 44px -22px rgb(32 37 29 / 0.32);
+  --shadow-glow: inset 0 0 0 1px var(--color-lime-400);
+}
+
+:root[data-mode='dark'] {
+  --color-ink-950: #0b0b0a;
+  --color-ink-900: #111110;
+  --color-ink-850: #161615;
+  --color-ink-800: #1c1c1a;
+  --color-ink-750: #232321;
+  --color-ink-700: #2b2b28;
+  --color-ink-600: #383834;
+  --color-ink-500: #4c4c47;
+  --color-white: #ffffff;
+  --color-border: rgb(255 255 255 / 0.07);
+  --color-scrim: rgb(0 0 0 / 0.7);
+  --color-fg: #f3f2ed;
+  --color-fg-muted: #a9a79f;
+  --color-fg-subtle: #7a786f;
+  --color-series-blue: #338ced;
+  --color-series-orange: #e76624;
+  --color-series-aqua: #00a888;
+  --color-blue-ink: #7db7f5;
+  --color-orange-ink: #f29a6c;
+  --color-green-ink: #4fd1a5;
+  --color-warn: #f2a600;
+  --color-danger: #eb6263;
+  --color-chart-grid: rgb(255 255 255 / 0.06);
+  --color-chart-cursor: rgb(255 255 255 / 0.04);
+  --shadow-card: none;
+  --shadow-pop: 0 20px 40px -24px rgb(0 0 0 / 0.8);
+}
+
+@layer base {
+  html { background: var(--color-ink-950); }
+  body {
+    @apply bg-ink-950 font-sans text-fg antialiased;
+    min-height: 100dvh;
+    -webkit-tap-highlight-color: transparent;
+    transition: background-color 0.25s ease;
+  }
+  ::selection { background: color-mix(in srgb, var(--color-lime-400) 45%, transparent); }
+  :focus-visible { outline: 2px solid var(--color-accent-ink); outline-offset: 2px; border-radius: 6px; }
+  input[type='number']::-webkit-inner-spin-button { opacity: 0.4; }
+  * { scrollbar-width: thin; scrollbar-color: var(--color-ink-500) transparent; }
+}
+
+@layer components {
+  .card {
+    @apply rounded-[var(--radius-card)] border border-border bg-ink-850;
+    box-shadow: var(--shadow-card);
+    min-width: 0;
+  }
+  .card-hover { @apply transition duration-200; }
+  .card-hover:hover { box-shadow: var(--shadow-pop); transform: translateY(-2px); }
+  .eyebrow { @apply text-[11px] font-semibold uppercase tracking-[0.14em] text-fg-subtle; }
+  .num { @apply font-display font-semibold tabular-nums tracking-normal; }
+  .field {
+    @apply w-full rounded-xl border border-border bg-ink-800 px-3.5 py-2.5 text-sm text-fg placeholder:text-fg-subtle
+      transition outline-none focus:border-accent-ink/60 focus:ring-2 focus:ring-lime-400/30;
+  }
+  .scroll-x { @apply flex gap-2 overflow-x-auto; scrollbar-width: none; }
+  .scroll-x::-webkit-scrollbar { display: none; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; }
+}
