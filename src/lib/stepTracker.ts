@@ -1,5 +1,5 @@
 import { useSyncExternalStore } from 'react';
-import { StepDetector } from './stepDetector';
+import { StepDetector, type IgnoreReason } from './stepDetector';
 import { todayKey } from './date';
 
 /**
@@ -18,6 +18,12 @@ export interface TrackerState {
   walking: boolean;
   /** True while the screen is being kept awake. */
   awake: boolean;
+  /** Movements that were not counted as steps, by reason, since counting started. */
+  ignored: Record<IgnoreReason, number>;
+  /** Why the most recent movement was not counted, or null if it was a step. */
+  lastIgnored: IgnoreReason | null;
+  /** Motion readings received from the sensor since counting started. */
+  samples: number;
 }
 
 type Sink = (date: string, steps: number) => void;
@@ -27,7 +33,10 @@ interface WakeLockSentinelLike { release: () => Promise<void>; addEventListener:
 const FLUSH_MS = 4000;
 const NO_SENSOR_MS = 3000;
 
-let state: TrackerState = { status: 'idle', sessionSteps: 0, walking: false, awake: false };
+const noIgnored = (): Record<IgnoreReason, number> => ({ small: 0, sideways: 0, fast: 0, strong: 0, uneven: 0 });
+let state: TrackerState = { status: 'idle', sessionSteps: 0, walking: false, awake: false, ignored: noIgnored(), lastIgnored: null, samples: 0 };
+let samples = 0;
+let ignoredTotal = 0;
 const listeners = new Set<() => void>();
 const detector = new StepDetector();
 let sink: Sink | null = null;
@@ -52,14 +61,17 @@ function onMotion(e: DeviceMotionEvent) {
   const a = e.accelerationIncludingGravity;
   if (!a || a.x == null || a.y == null || a.z == null) return;
   gotSample = true;
+  samples++;
   if (state.status === 'starting') update({ status: 'counting' });
   const n = detector.push({ t: e.timeStamp || performance.now(), x: a.x, y: a.y, z: a.z });
-  if (n > 0) {
-    unflushed += n;
-    update({ sessionSteps: state.sessionSteps + n, walking: true });
-  } else if (state.walking !== detector.walking) {
-    update({ walking: detector.walking });
-  }
+  const { ignored, last } = detector.stats;
+  const total = ignored.small + ignored.sideways + ignored.fast + ignored.strong + ignored.uneven;
+  const patch: Partial<TrackerState> = {};
+  if (n > 0) { unflushed += n; patch.sessionSteps = state.sessionSteps + n; }
+  if (state.walking !== detector.walking) patch.walking = detector.walking;
+  if (total !== ignoredTotal || last !== state.lastIgnored) { ignoredTotal = total; patch.ignored = { ...ignored }; patch.lastIgnored = last; }
+  if (samples % 30 === 0) patch.samples = samples;
+  if (Object.keys(patch).length) update(patch);
 }
 
 async function acquireWakeLock() {
@@ -110,8 +122,10 @@ export async function startTracking(addSteps: Sink): Promise<TrackerStatus> {
   }
 
   detector.reset();
+  Object.assign(detector.stats, { steps: 0, last: null, ignored: noIgnored() });
   gotSample = false;
-  update({ status: 'starting', sessionSteps: 0, walking: false });
+  samples = ignoredTotal = 0;
+  update({ status: 'starting', sessionSteps: 0, walking: false, ignored: noIgnored(), lastIgnored: null, samples: 0 });
   window.addEventListener('devicemotion', onMotion);
   document.addEventListener('visibilitychange', onVisibility);
   window.addEventListener('pagehide', flush);

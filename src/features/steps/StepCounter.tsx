@@ -1,4 +1,4 @@
-import { useEffect } from 'react';
+import { Fragment, useEffect } from 'react';
 import { motion } from 'framer-motion';
 import { Footprints, MonitorSmartphone, Pause, Play, ShieldAlert, Sun } from 'lucide-react';
 import { useShallow } from 'zustand/react/shallow';
@@ -7,6 +7,16 @@ import { Switch } from '@/components/ui/Field';
 import { toast } from '@/components/ui/Toast';
 import { useAppStore } from '@/store/useAppStore';
 import { isTracking, sensorAvailability, setKeepAwake, startTracking, stopTracking, useStepTracker, type TrackerStatus } from '@/lib/stepTracker';
+import type { IgnoreReason } from '@/lib/stepDetector';
+
+/** Why a movement was not counted, in plain words. */
+const IGNORE_LABELS: Record<IgnoreReason, string> = {
+  sideways: 'Sideways shake',
+  fast: 'Too fast for steps',
+  strong: 'Too strong for steps',
+  uneven: 'Uneven rhythm',
+  small: 'Small bumps',
+};
 import { cn } from '@/lib/cn';
 
 const MESSAGES: Partial<Record<TrackerStatus, { title: string; text: string }>> = {
@@ -51,7 +61,7 @@ export function StepCounterPanel({ compact = false }: { compact?: boolean }) {
   const { on, keepAwake } = useAppStore(useShallow((s) => ({ on: s.settings.stepCounter, keepAwake: s.settings.keepAwake })));
   const updateSettings = useAppStore((s) => s.updateSettings);
   const addSteps = useAppStore((s) => s.addSteps);
-  const { status, sessionSteps, walking, awake } = useStepTracker();
+  const { status, sessionSteps, walking, awake, ignored, lastIgnored, samples } = useStepTracker();
   const problem = MESSAGES[status] ?? (sensorAvailability() !== 'ok' ? MESSAGES[sensorAvailability() as TrackerStatus] : undefined);
   const running = on && (status === 'counting' || status === 'starting' || status === 'paused');
 
@@ -106,6 +116,16 @@ export function StepCounterPanel({ compact = false }: { compact?: boolean }) {
             </div>
             <p className="text-right text-[11px] text-fg-subtle">Saved to today<br />every few seconds</p>
           </div>
+          <details className="group mt-2 rounded-xl px-1 text-xs text-fg-muted">
+            <summary className="cursor-pointer select-none py-1.5 font-semibold text-fg-subtle hover:text-fg">Sensor details</summary>
+            <dl className="grid grid-cols-2 gap-x-4 gap-y-1 pb-1 pt-1">
+              <dt>Sensor readings</dt><dd className="num text-right text-fg">{samples.toLocaleString()}</dd>
+              {(Object.keys(IGNORE_LABELS) as IgnoreReason[]).map((r) => (
+                <Fragment key={r}><dt>{IGNORE_LABELS[r]}</dt><dd className="num text-right text-fg">{ignored[r].toLocaleString()}</dd></Fragment>
+              ))}
+            </dl>
+            <p className="pb-1 text-fg-subtle">Last movement: <span className="font-semibold text-fg">{lastIgnored ? IGNORE_LABELS[lastIgnored].toLowerCase() : 'counted as a step'}</span></p>
+          </details>
         </motion.div>
       )}
 

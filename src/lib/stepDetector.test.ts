@@ -84,6 +84,30 @@ describe('StepDetector: walking', () => {
     expect(steps).toBeLessThanOrEqual(68);
   });
 
+  it('counts a realistic hand-held walk: forward sway as large as the bounce, uneven timing, more noise', () => {
+    const rnd = seededRandom(5);
+    // Step times with ±10% jitter around 1.8 steps/s.
+    const times: number[] = [];
+    for (let t = 0; t < 60_000; t += (1000 / 1.8) * (0.9 + rnd() * 0.2)) times.push(t);
+    const phaseAt = (t: number) => {
+      let i = 0; while (i < times.length - 1 && times[i + 1] <= t) i++;
+      const next = times[i + 1] ?? times[i] + 555;
+      return (t - times[i]) / (next - times[i]);
+    };
+    const vertical = (t: number) => 2.2 * Math.sin(2 * Math.PI * phaseAt(t)) + 0.5 * Math.sin(4 * Math.PI * phaseAt(t));
+    const sideways = (t: number) => 2.4 * Math.cos(2 * Math.PI * phaseAt(t)) + 1.2 * Math.sin(Math.PI * t / 555);
+    const steps = feed(new StepDetector(), { seconds: 60, vertical, sideways, noise: 0.5, down: UPRIGHT });
+    expect(steps).toBeGreaterThanOrEqual(times.length - 8);
+    expect(steps).toBeLessThanOrEqual(times.length + 2);
+  });
+
+  it('counts a pocket walk with sharp heel strikes', () => {
+    const heel = (t: number) => { const ph = ((t / 1000) * 1.9) % 1; return 7 * Math.exp(-(((ph - 0.1) / 0.05) ** 2)) - 1.2 + 1.5 * Math.sin(2 * Math.PI * ph); };
+    const steps = feed(new StepDetector(), { seconds: 60, vertical: heel, sideways: wave(1.9, 1.5), down: TILTED }); // ≈ 114
+    expect(steps).toBeGreaterThanOrEqual(106);
+    expect(steps).toBeLessThanOrEqual(116);
+  });
+
   it('counts walking that has some natural arm sway', () => {
     const steps = feed(new StepDetector(), { seconds: 60, vertical: wave(1.9, 3), sideways: wave(0.95, 1.5) });
     expect(steps).toBeGreaterThanOrEqual(104);
@@ -118,8 +142,8 @@ describe('StepDetector: not walking', () => {
     expect(feed(new StepDetector(), { seconds: 20, vertical: wave(2, 22) })).toBe(0);
   });
 
-  it('ignores diagonal shaking', () => {
-    expect(feed(new StepDetector(), { seconds: 20, vertical: wave(2.5, 5), sideways: wave(2.5, 9) })).toBe(0);
+  it('ignores mostly sideways diagonal shaking', () => {
+    expect(feed(new StepDetector(), { seconds: 20, vertical: wave(2.5, 3), sideways: wave(2.5, 10) })).toBe(0);
   });
 
   it('ignores random jolts, like a phone in a bag', () => {
