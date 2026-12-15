@@ -4,6 +4,7 @@ import { BrowserRouter } from 'react-router-dom';
 import App from './App';
 import { useAppStore } from './store/useAppStore';
 import { applyTheme } from './lib/theme';
+import { initInstall, registerServiceWorker } from './lib/install';
 import './index.css';
 
 // Apply the saved theme before the first paint, then keep it in sync.
@@ -15,9 +16,12 @@ syncTheme();
 useAppStore.subscribe((s, prev) => { if (s.settings !== prev.settings) syncTheme(); });
 window.matchMedia?.('(prefers-color-scheme: dark)').addEventListener?.('change', syncTheme);
 
+initInstall();
+registerServiceWorker();
+
 createRoot(document.getElementById('root')!).render(
   <StrictMode>
-    <BrowserRouter>
+    <BrowserRouter basename={import.meta.env.BASE_URL}>
       <App />
     </BrowserRouter>
   </StrictMode>,

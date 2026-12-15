@@ -8,6 +8,7 @@ import { ActivityRings } from '@/components/ui/ProgressRing';
 import { Modal } from '@/components/ui/Modal';
 import { ExerciseArt } from '@/components/ExerciseArt';
 import { ThemePanel } from '@/features/settings/ThemePanel';
+import { InstallButton } from '@/features/install/InstallApp';
 import { CATEGORIES } from '@/features/workouts/CategoryGrid';
 import { EXERCISES, FOODS } from '@/data/catalog';
 import { LIBRARY_WORKOUTS } from '@/data/workouts';
@@ -72,6 +73,7 @@ export default function Landing() {
             <a href="#how" className="transition hover:text-fg">How it works</a>
           </nav>
           <div className="flex items-center gap-1.5">
+            <InstallButton />
             <button type="button" onClick={() => setThemeOpen(true)} className="grid h-10 w-10 place-items-center rounded-xl text-fg-muted transition hover:bg-ink-800 hover:text-fg" aria-label="Theme settings" title="Theme">
               <Palette className="h-5 w-5" />
             </button>

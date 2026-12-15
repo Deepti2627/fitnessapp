@@ -5,16 +5,17 @@ import { useShallow } from 'zustand/react/shallow';
 import { PageHeader } from '@/components/ui/Feedback';
 import { Card, CardHeader } from '@/components/ui/Card';
 import { Button } from '@/components/ui/Button';
-import { Input } from '@/components/ui/Field';
+import { Input, SwitchButton } from '@/components/ui/Field';
 import { Modal } from '@/components/ui/Modal';
 import { toast } from '@/components/ui/Toast';
 import { exportData, useAppStore } from '@/store/useAppStore';
 import { recommendGoals } from '@/lib/fitness';
 import { useDocumentTitle } from '@/hooks/useDocumentTitle';
 import type { DailyGoals } from '@/types';
-import { cn } from '@/lib/cn';
 import { ThemePanel } from '@/features/settings/ThemePanel';
-import { Palette } from 'lucide-react';
+import { Palette, Smartphone } from 'lucide-react';
+import { StepCounterPanel } from '@/features/steps/StepCounter';
+import { InstallPanel } from '@/features/install/InstallApp';
 
 const GOAL_FIELDS: { key: keyof DailyGoals; label: string; suffix: string; min: number; max: number }[] = [
   { key: 'steps', label: 'Daily steps', suffix: 'steps', min: 1000, max: 50000 },
@@ -35,10 +36,7 @@ function Toggle({ checked, onChange, label, description, icon }: { checked: bool
         <span className="grid h-9 w-9 place-items-center rounded-xl bg-white/[0.05] text-fg-muted">{icon}</span>
         <span><span className="block text-sm font-medium">{label}</span><span className="block text-xs text-fg-subtle">{description}</span></span>
       </span>
-      <button type="button" role="switch" aria-checked={checked} onClick={() => onChange(!checked)}
-        className={cn('relative h-6 w-11 shrink-0 rounded-full transition', checked ? 'bg-lime-400' : 'bg-ink-600')}>
-        <span className={cn('absolute top-0.5 h-5 w-5 rounded-full bg-[#fff] shadow transition-all', checked ? 'left-[22px]' : 'left-0.5')} />
-      </button>
+      <SwitchButton checked={checked} onChange={onChange} label={label} />
     </label>
   );
 }
@@ -121,6 +119,14 @@ export default function Settings() {
       <Card>
         <CardHeader icon={<Palette className="h-4 w-4" />} title="Appearance" subtitle="Light, dark or system mode, plus six colour themes." />
         <ThemePanel />
+      </Card>
+
+      <Card>
+        <CardHeader icon={<Smartphone className="h-4 w-4" />} title="Phone app & steps" subtitle="Install FitTrack on your phone and count steps with its motion sensor." />
+        <div className="grid gap-3 lg:grid-cols-2">
+          <StepCounterPanel />
+          <InstallPanel />
+        </div>
       </Card>
 
       <div className="grid gap-5 lg:grid-cols-2">

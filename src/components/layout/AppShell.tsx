@@ -10,6 +10,7 @@ import { PageSkeleton } from '@/components/ui/Feedback';
 import { Modal } from '@/components/ui/Modal';
 import { ErrorBoundary } from '@/components/ErrorBoundary';
 import { ThemePanel } from '@/features/settings/ThemePanel';
+import { StepCounterBadge } from '@/features/steps/StepCounter';
 import { ACCOUNT_ITEMS, MOBILE_PRIMARY, NAV_ITEMS, type NavItem } from './nav';
 import { Logo } from './Logo';
 
@@ -67,7 +68,7 @@ function ProfileCard({ onTheme }: { onTheme: () => void }) {
 function Sidebar({ onTheme }: { onTheme: () => void }) {
   return (
     <aside className="fixed inset-y-0 left-0 z-30 hidden w-64 flex-col border-r border-border bg-ink-900 px-4 py-4 lg:flex">
-      <Link to="/" className="mb-5 px-2" aria-label="FitTrack home"><Logo /></Link>
+      <div className="mb-5 flex items-center justify-between gap-2 px-2"><Link to="/" aria-label="FitTrack home"><Logo /></Link><StepCounterBadge /></div>
       <nav className="mb-3 flex flex-1 flex-col gap-0.5 overflow-y-auto" aria-label="Main">
         <p className="eyebrow mb-1.5 px-3">Train</p>
         {NAV_ITEMS.map((item) => <SideLink key={item.to} item={item} />)}
@@ -169,6 +170,7 @@ export function AppShell() {
       <header className="sticky top-0 z-30 flex items-center justify-between border-b border-border bg-ink-900/90 px-4 py-3 backdrop-blur-xl lg:hidden">
         <Link to="/" aria-label="FitTrack home"><Logo /></Link>
         <div className="flex items-center gap-1.5">
+          <Link to="/dashboard" aria-label="Steps counted with your phone"><StepCounterBadge /></Link>
           <button onClick={openTheme} className="grid h-10 w-10 place-items-center rounded-xl text-fg-muted hover:bg-ink-800" aria-label="Theme settings"><Palette className="h-5 w-5" /></button>
           <Link to="/profile" aria-label="Profile"><Avatar size="h-9 w-9 text-sm" /></Link>
         </div>

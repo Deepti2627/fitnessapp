@@ -5,6 +5,7 @@ import { AppShell } from '@/components/layout/AppShell';
 import { PageSkeleton } from '@/components/ui/Feedback';
 import { Toaster } from '@/components/ui/Toast';
 import { CelebrationLayer } from '@/components/ui/Celebration';
+import { StepCounterSync } from '@/features/steps/StepCounter';
 import { ErrorBoundary } from '@/components/ErrorBoundary';
 import { useAppStore } from '@/store/useAppStore';
 
@@ -58,6 +59,7 @@ export default function App() {
       </ErrorBoundary>
       <Toaster />
       <CelebrationLayer />
+      <StepCounterSync />
     </MotionConfig>
   );
 }

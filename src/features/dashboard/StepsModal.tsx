@@ -5,6 +5,8 @@ import { Input } from '@/components/ui/Field';
 import { Segmented } from '@/components/ui/Chip';
 import { toast } from '@/components/ui/Toast';
 import { useAppStore } from '@/store/useAppStore';
+import { StepCounterPanel } from '@/features/steps/StepCounter';
+import { todayKey } from '@/lib/date';
 
 export function StepsModal({ open, onClose, date }: { open: boolean; onClose: () => void; date: string }) {
   const current = useAppStore((s) => s.activity[date]?.steps ?? 0);
@@ -27,6 +29,7 @@ export function StepsModal({ open, onClose, date }: { open: boolean; onClose: ()
   return (
     <Modal open={open} onClose={onClose} title="Log steps" description={`Current total: ${current.toLocaleString()} steps`} size="sm"
       footer={<><Button variant="ghost" onClick={onClose}>Cancel</Button><Button onClick={submit}>Save</Button></>}>
+      {date === todayKey() && <div className="mb-5"><StepCounterPanel compact /></div>}
       <form onSubmit={(e) => { e.preventDefault(); submit(); }} className="space-y-4">
         <Segmented value={mode} onChange={setMode} options={[{ value: 'add', label: 'Add steps' }, { value: 'set', label: 'Set total' }]} />
         <Input autoFocus label={mode === 'add' ? 'Steps to add' : 'Total steps today'} type="number" inputMode="numeric" min={0} value={value}
@@ -38,7 +41,7 @@ export function StepsModal({ open, onClose, date }: { open: boolean; onClose: ()
             ))}
           </div>
         )}
-        <p className="text-xs text-fg-subtle">Browsers can't read your phone's step counter, so enter steps from your phone or watch.</p>
+        <p className="text-xs text-fg-subtle">Walked with the app closed? Add those steps here from your phone's health app or your watch.</p>
       </form>
     </Modal>
   );

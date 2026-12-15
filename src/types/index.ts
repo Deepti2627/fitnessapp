@@ -181,6 +181,10 @@ export interface Settings {
   reducedMotion: boolean;
   themeMode: 'light' | 'dark' | 'system';
   accent: 'volt' | 'ocean' | 'royal' | 'rose' | 'ember' | 'violet';
+  /** Count steps with the phone's motion sensor while the app is open. */
+  stepCounter: boolean;
+  /** Keep the screen on while the step counter runs. */
+  keepAwake: boolean;
 }
 
 export interface MotivationState {

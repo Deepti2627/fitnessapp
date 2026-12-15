@@ -12,6 +12,7 @@ A fitness web app for workouts, nutrition, progress tracking and challenges. It 
 - **Progress**: weight log and trend, BMI calculator, body measurements, calories burned, workout frequency, active minutes, steps, workout history and personal records, over 7D / 30D / 90D / 1Y or a custom date range.
 - **Challenges**: daily and weekly challenges, XP, levels, streaks and achievement badges.
 - **Coach**: a keyword-matching fitness assistant backed by a local knowledge base. It is clearly labelled as rule-based and not medical advice.
+- **Phone app and step counter**: installable on Android (home-screen icon, full screen, works offline) and counts steps with the phone's motion sensor while the app is open.
 - **Profile and settings**: onboarding flow, editable profile, adjustable daily goals, timer sounds, reduced motion, JSON backup export/import, reset to demo data, and delete all data.
 
 ## Getting started
@@ -27,6 +28,14 @@ npm run preview    # serve the production build
 ```
 
 On first launch, choose **Get started** to create a profile, or **Explore with demo data** to load 90 days of sample history.
+
+## Install on an Android phone
+
+The app is deployed to GitHub Pages by the workflow in `.github/workflows/deploy.yml` on every push to `main`. One-time setup: in the GitHub repository open **Settings → Pages** and set **Source** to **GitHub Actions**.
+
+Then open `https://<user>.github.io/<repo>/` in Chrome on the phone and tap **Install** (or Chrome menu → **Install app**). Installing and step counting need https, so use the Pages link rather than a local network address.
+
+To count steps, open **Log steps** on the dashboard or **Settings → Phone app & steps** and tap **Start**. Android pauses the motion sensor when the screen is off or another app is in front, so steps are counted only while FitTrack is open; turn on **Keep screen on while counting** for walks. Steps taken with the app closed can still be added by hand.
 
 ## Tech stack
 
@@ -51,6 +60,6 @@ Business logic in `src/lib` and `src/features/player` is framework-free and cove
 ## Notes
 
 - Nutritional values and calorie estimates are approximate.
-- Browsers cannot read a phone's step counter, so steps are entered manually.
+- Web apps cannot read the phone's built-in step history (Health Connect), so the counter only sees steps taken while FitTrack is open.
 - Exercise tiles are rendered locally with icons; no third-party images are bundled.
 - FitTrack provides general fitness information and is not a substitute for professional medical advice.

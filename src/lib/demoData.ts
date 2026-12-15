@@ -30,7 +30,7 @@ export const DEFAULT_GOALS: DailyGoals = {
   steps: 8000, caloriesBurned: 500, activeMinutes: 30, waterMl: 2500, calorieIntake: 2100, proteinG: 110, carbsG: 240, fatG: 65, workoutsPerWeek: 4,
 };
 
-export const DEFAULT_SETTINGS: Settings = { sound: true, reducedMotion: false, themeMode: 'light', accent: 'volt' };
+export const DEFAULT_SETTINGS: Settings = { sound: true, reducedMotion: false, themeMode: 'light', accent: 'volt', stepCounter: false, keepAwake: false };
 
 export const emptyData = (): AppData => ({
   profile: null, goals: DEFAULT_GOALS, sessions: [], foodEntries: [], activity: {}, weights: [], measurements: [],
